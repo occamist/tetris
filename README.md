@@ -1,24 +1,15 @@
 # Tetris
 
-Tetris for the terminal written in Go and Tcell Go library. The rules follow
-the NES-era classic: same gravity speeds, scoring, level progression, piece
-randomizer and rotation, with a ghost piece and hard drop added on top.
+Tetris for the terminal written in Go and Tcell Go library. The rules follow the NES-era classic.
 
-For original one that I have written manually by hand in C, do visit [tetris v1](https://github.com/occamist/tetris/tree/ae25cc05923464328a811e2291f46035dcf7b19c)
+For original one that I have written manually by hand in C and SDL, do visit [tetris v1](https://github.com/occamist/tetris/tree/ae25cc05923464328a811e2291f46035dcf7b19c)
 
 > [!NOTE]
 > Grid lines use the block characters `▁` (U+2581) and `🭿` (U+1FB7F).
 > Terminals that draw block characters themselves line them up exactly with
-> the cell edges: GNOME Console/Terminal (VTE), kitty, WezTerm, foot, iTerm2.
-> Elsewhere they come from your font. If you see boxes or broken lines, run with `-nogrid`.
+> the cell edges. Elsewhere they come from your font. If you see boxes or broken lines, run with `-nogrid`.
 
 ## Installation
-
-### Grab Binaries
-
-You can find the binaries through GitHub [releases](https://github.com/occamist/tetris/releases/).
-
-### Install Via Go
 
 ```shell
   go install github.com/occamist/tetris/v2/cmd/tetris@latest
